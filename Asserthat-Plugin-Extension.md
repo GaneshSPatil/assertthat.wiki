@@ -62,8 +62,6 @@ assert.that(actual).is.false();
 ```
 ----
 
-----
-
 #### `assert.fail`:
 `fail` method can be used to fail the assertion.
 `fail` is a custom assertthat method which will fail the assertion and prettyprint result.
